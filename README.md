@@ -1,10 +1,8 @@
 # Hi There 👋
 
-IT professional with over 12 years of experience in software development, starting in 2013. Strong foundation as a Developer, with progressive specialization in Data Science, Cybersecurity, Cloud Computing, Artificial Intelligence, and Enterprise Systems. Experienced in building and maintaining scalable applications, data pipelines, and cloud-based infrastructures that support business-critical operations.
+IT professional with over 12 years of experience in software engineering (since 2013), specializing in intelligent automation, applied AI, and algorithmic trading bots. Leveraging a strong foundation in scalable architecture, data pipelines, and cloud infrastructure to build reliable, low-latency, and autonomous trading systems.
 
-Proficient in designing secure systems, applying best practices in application security, access control, and risk mitigation. Hands-on experience with data analysis, model implementation, and AI-driven solutions to support decision-making and automation. Familiar with enterprise environments, including system integration, performance optimization, and long-term maintainability.
-
-Comfortable working independently or within cross-functional teams, with a strong focus on reliability, efficiency, and continuous improvement. Adept at translating technical requirements into practical solutions aligned with business objectives.
+Experienced in developing end-to-end trading bots—from real-time market data ingestion and predictive AI/ML modeling to automated order execution and risk management. Applies enterprise-grade security practices, API protection, and fault-tolerant design to safeguard capital and ensure 24/7 operational uptime. Adept at translating complex trading strategies and business workflows into high-efficiency automated solutions.
 
 ## Projects
 
